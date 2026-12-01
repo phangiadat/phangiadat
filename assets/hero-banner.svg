@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="100%" height="auto" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Phan Gia Dat — Midnight Developer</title>
+  <desc id="desc">A handcrafted pixel-art night workspace with a moonlit city, a live code editor, a systems map, a server rack, coffee, and a tiny robot assistant.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.6" stop-color="#101A2B"/>
+      <stop offset="1" stop-color="#15162B"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17253B"/>
+      <stop offset="1" stop-color="#0D1523"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#27344A"/>
+      <stop offset="1" stop-color="#17202F"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8B949E" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="windowClip"><rect x="461" y="44" width="486" height="174" rx="5"/></clipPath>
+    <style><![CDATA[
+      .star-a { animation: twinkle 3.8s ease-in-out infinite; }
+      .star-b { animation: twinkle 5.2s ease-in-out 1.2s infinite; }
+      .cursor { animation: blink 1.05s steps(2, end) infinite; }
+      .steam-a { animation: steam 3s ease-out infinite; }
+      .steam-b { animation: steam 3s ease-out 1.45s infinite; }
+      .packet-a { animation: packet 3.8s linear infinite; }
+      .packet-b { animation: packet 3.8s linear 1.9s infinite; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .eye { animation: blink 4.5s steps(2, end) infinite; }
+      @keyframes twinkle { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+      @keyframes blink { 0%, 47%, 100% { opacity: 1; } 48%, 54% { opacity: 0; } }
+      @keyframes steam { 0% { opacity: 0; transform: translateY(5px); } 25% { opacity: .55; } 100% { opacity: 0; transform: translateY(-13px); } }
+      @keyframes packet { 0% { transform: translateX(0); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateX(37px); opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .star-a, .star-b, .cursor, .steam-a, .steam-b, .packet-a, .packet-b, .pulse, .eye { animation: none !important; }
+      }
+    ]]></style>
+  </defs>
+
+  <rect width="1000" height="410" rx="14" fill="url(#sky)"/>
+  <rect x="1" y="1" width="998" height="408" rx="13" fill="url(#grid)" stroke="#30363D" stroke-width="2"/>
+  <path d="M28 62H37V334H28" fill="none" stroke="#58A6FF" stroke-opacity=".42" stroke-width="2"/>
+  <circle cx="38" cy="61" r="3" fill="#2DD4BF"/>
+
+  <text x="58" y="56" fill="#8B949E" font-family="Courier New, monospace" font-size="12" letter-spacing="2.2">MIDNIGHT DEVELOPER  /  SYSTEMS STUDIO</text>
+  <text x="55" y="132" fill="#E6EDF3" font-family="Segoe UI, Arial, sans-serif" font-size="49" font-weight="700" letter-spacing="2">PHAN GIA DAT</text>
+  <rect x="58" y="151" width="37" height="3" fill="#58A6FF"/>
+  <rect x="99" y="151" width="15" height="3" fill="#A78BFA"/>
+  <text x="58" y="184" fill="#C9D4E2" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">Software Engineering Student</text>
+  <text x="58" y="214" fill="#8B949E" font-family="Segoe UI, Arial, sans-serif" font-size="19">Backend &amp; Full-Stack Developer</text>
+  <text x="58" y="249" fill="#A9B6C7" font-family="Segoe UI, Arial, sans-serif" font-size="15">Building reliable software and intelligent systems.</text>
+  <g font-family="Courier New, monospace" font-size="10" letter-spacing=".7">
+    <rect x="58" y="274" width="105" height="22" rx="4" fill="#161B22" stroke="#30363D"/>
+    <circle cx="70" cy="285" r="3" fill="#58A6FF"/>
+    <text x="80" y="289" fill="#C9D4E2">API DESIGN</text>
+    <rect x="171" y="274" width="104" height="22" rx="4" fill="#161B22" stroke="#30363D"/>
+    <circle cx="183" cy="285" r="3" fill="#A78BFA"/>
+    <text x="193" y="289" fill="#C9D4E2">DATA SYSTEMS</text>
+    <rect x="283" y="274" width="108" height="22" rx="4" fill="#161B22" stroke="#30363D"/>
+    <circle cx="295" cy="285" r="3" fill="#2DD4BF"/>
+    <text x="305" y="289" fill="#C9D4E2">INTELLIGENT APPS</text>
+  </g>
+  <text x="58" y="316" fill="#526177" font-family="Courier New, monospace" font-size="10" letter-spacing="1.2">HO CHI MINH CITY  ·  UTC+7</text>
+
+  <rect x="456" y="39" width="496" height="184" rx="7" fill="#0A101B" stroke="#34455C" stroke-width="2"/>
+  <g clip-path="url(#windowClip)">
+    <rect x="461" y="44" width="486" height="174" fill="url(#glass)"/>
+    <circle cx="848" cy="90" r="45" fill="#58A6FF" opacity=".05"/>
+    <circle cx="848" cy="90" r="22" fill="#DCE8F7" opacity=".9"/>
+    <circle cx="858" cy="82" r="21" fill="#17253B"/>
+    <g fill="#DCE8F7">
+      <rect class="star-a" x="492" y="67" width="2" height="2"/>
+      <rect class="star-b" x="538" y="101" width="2" height="2"/>
+      <rect class="star-a" x="593" y="75" width="2" height="2"/>
+      <rect class="star-b" x="650" y="59" width="2" height="2"/>
+      <rect class="star-a" x="699" y="99" width="2" height="2"/>
+      <rect class="star-b" x="762" y="67" width="2" height="2"/>
+      <rect class="star-a" x="905" y="119" width="2" height="2"/>
+      <rect class="star-b" x="884" y="57" width="2" height="2"/>
+    </g>
+    <path d="M461 185H947V224H461Z" fill="#111B2B"/>
+    <g fill="#111827">
+      <rect x="474" y="147" width="45" height="70"/>
+      <rect x="526" y="124" width="57" height="93"/>
+      <rect x="590" y="158" width="42" height="59"/>
+      <rect x="639" y="134" width="67" height="83"/>
+      <rect x="712" y="162" width="45" height="55"/>
+      <rect x="765" y="139" width="56" height="78"/>
+      <rect x="827" y="152" width="44" height="65"/>
+      <rect x="878" y="128" width="61" height="89"/>
+    </g>
+    <g fill="#58A6FF" opacity=".45">
+      <rect x="483" y="158" width="4" height="5"/><rect x="495" y="158" width="4" height="5"/>
+      <rect x="537" y="137" width="4" height="5"/><rect x="550" y="137" width="4" height="5"/><rect x="563" y="137" width="4" height="5"/>
+      <rect x="537" y="151" width="4" height="5"/><rect x="563" y="151" width="4" height="5"/>
+      <rect x="650" y="146" width="4" height="5"/><rect x="663" y="146" width="4" height="5"/><rect x="689" y="146" width="4" height="5"/>
+      <rect x="776" y="151" width="4" height="5"/><rect x="789" y="151" width="4" height="5"/>
+      <rect x="891" y="140" width="4" height="5"/><rect x="904" y="140" width="4" height="5"/><rect x="917" y="140" width="4" height="5"/>
+    </g>
+    <g fill="#A78BFA" opacity=".52">
+      <rect x="604" y="170" width="4" height="5"/><rect x="617" y="170" width="4" height="5"/>
+      <rect x="839" y="164" width="4" height="5"/><rect x="852" y="164" width="4" height="5"/>
+    </g>
+    <path d="M461 206H947" stroke="#2DD4BF" stroke-opacity=".15" stroke-width="2"/>
+  </g>
+  <path d="M704 40V223M456 131H952" stroke="#34455C" stroke-width="3" opacity=".75"/>
+
+  <g>
+    <rect x="516" y="119" width="252" height="179" rx="7" fill="#090D14" stroke="#3A4A61" stroke-width="3"/>
+    <rect x="526" y="130" width="232" height="151" fill="#0D1420"/>
+    <rect x="526" y="130" width="232" height="17" fill="#182334"/>
+    <circle cx="537" cy="138.5" r="2" fill="#F78166"/>
+    <circle cx="545" cy="138.5" r="2" fill="#E3B341"/>
+    <circle cx="553" cy="138.5" r="2" fill="#2DD4BF"/>
+    <text x="566" y="142" fill="#8B949E" font-family="Courier New, monospace" font-size="8">workspace / service.ts</text>
+    <text x="538" y="164" fill="#8B949E" font-family="Courier New, monospace" font-size="9">$ pnpm run dev</text>
+    <text x="538" y="180" fill="#2DD4BF" font-family="Courier New, monospace" font-size="9">✓ api listening :4000</text>
+    <text x="538" y="197" fill="#A78BFA" font-family="Courier New, monospace" font-size="9">const workspace = await</text>
+    <text x="538" y="211" fill="#E6EDF3" font-family="Courier New, monospace" font-size="9">  authorize(member, board);</text>
+    <text x="538" y="228" fill="#58A6FF" font-family="Courier New, monospace" font-size="9">  await tx.commit();</text>
+    <text x="538" y="246" fill="#8B949E" font-family="Courier New, monospace" font-size="9">socket.emit('board.updated')</text>
+    <rect class="cursor" x="539" y="256" width="5" height="10" fill="#58A6FF"/>
+    <rect x="634" y="298" width="16" height="18" fill="#26354B"/>
+    <rect x="604" y="315" width="77" height="5" rx="2" fill="#364760"/>
+    <circle class="pulse" cx="744" cy="291" r="2.5" fill="#2DD4BF"/>
+  </g>
+
+  <g>
+    <rect x="779" y="151" width="157" height="143" rx="6" fill="#090D14" stroke="#3A4A61" stroke-width="3"/>
+    <rect x="788" y="160" width="139" height="119" fill="#101827"/>
+    <rect x="788" y="160" width="139" height="16" fill="#1A2638"/>
+    <text x="798" y="171" fill="#8B949E" font-family="Courier New, monospace" font-size="8">SYSTEM MAP</text>
+    <path d="M811 211H842M856 211L883 195M856 211L883 229M896 195V229" fill="none" stroke="#40516A" stroke-width="2"/>
+    <circle cx="808" cy="211" r="8" fill="#1B3653" stroke="#58A6FF" stroke-width="2"/>
+    <circle class="pulse" cx="842" cy="211" r="8" fill="#2A2347" stroke="#A78BFA" stroke-width="2"/>
+    <circle cx="887" cy="194" r="8" fill="#153A39" stroke="#2DD4BF" stroke-width="2"/>
+    <circle cx="887" cy="230" r="8" fill="#1B3653" stroke="#58A6FF" stroke-width="2"/>
+    <text x="799" y="239" fill="#8B949E" font-family="Courier New, monospace" font-size="7">API</text>
+    <text x="835" y="239" fill="#8B949E" font-family="Courier New, monospace" font-size="7">RAG</text>
+    <text x="879" y="253" fill="#8B949E" font-family="Courier New, monospace" font-size="7">DB</text>
+    <rect x="800" y="260" width="105" height="3" rx="1" fill="#26384F"/>
+    <rect x="800" y="267" width="77" height="3" rx="1" fill="#26384F"/>
+    <circle class="packet-a" cx="817" cy="211" r="2.5" fill="#E6EDF3"/>
+  </g>
+
+  <g>
+    <rect x="455" y="267" width="48" height="53" rx="3" fill="#111A28" stroke="#46566C" stroke-width="2"/>
+    <rect x="461" y="274" width="36" height="13" fill="#1B293B"/>
+    <rect x="461" y="291" width="36" height="13" fill="#1B293B"/>
+    <rect x="465" y="279" width="9" height="3" fill="#2D4059"/>
+    <rect x="465" y="296" width="9" height="3" fill="#2D4059"/>
+    <circle class="pulse" cx="490" cy="280" r="2" fill="#2DD4BF"/>
+    <circle class="pulse" cx="490" cy="297" r="2" fill="#58A6FF"/>
+    <path d="M503 297H516" stroke="#2DD4BF" stroke-opacity=".55" stroke-dasharray="2 4" stroke-width="2"/>
+    <circle class="packet-b" cx="503" cy="297" r="2.5" fill="#2DD4BF"/>
+  </g>
+
+  <path d="M416 321H970V335H416Z" fill="#34445D"/>
+  <path d="M416 335H970V347H416Z" fill="url(#desk)"/>
+  <path d="M458 347V383M928 347V383" stroke="#26364C" stroke-width="11"/>
+  <path d="M440 383H480M908 383H948" stroke="#34445D" stroke-width="7"/>
+  <path d="M424 352H962" stroke="#58A6FF" stroke-opacity=".16" stroke-width="2"/>
+
+  <g>
+    <rect x="558" y="288" width="39" height="28" rx="4" fill="#1D2A3D" stroke="#64748B" stroke-width="2"/>
+    <path d="M597 294H603V307H597" fill="none" stroke="#64748B" stroke-width="3"/>
+    <path d="M566 288V284H589V288" fill="#172338" stroke="#64748B" stroke-width="1"/>
+    <ellipse cx="577" cy="288" rx="10" ry="2.5" fill="#4A3550"/>
+    <path class="steam-a" d="M568 280C565 275 572 273 569 268" fill="none" stroke="#8B949E" stroke-width="2"/>
+    <path class="steam-b" d="M581 280C578 275 585 273 582 268" fill="none" stroke="#8B949E" stroke-width="2"/>
+    <rect x="568" y="311" width="19" height="3" fill="#A78BFA" opacity=".55"/>
+  </g>
+
+  <g transform="translate(686 303)">
+    <rect x="0" y="0" width="93" height="13" rx="3" fill="#172233" stroke="#46566C"/>
+    <g fill="#53647B">
+      <rect x="6" y="4" width="6" height="3"/><rect x="15" y="4" width="6" height="3"/><rect x="24" y="4" width="6" height="3"/>
+      <rect x="33" y="4" width="6" height="3"/><rect x="42" y="4" width="6" height="3"/><rect x="51" y="4" width="6" height="3"/>
+      <rect x="60" y="4" width="6" height="3"/><rect x="69" y="4" width="6" height="3"/><rect x="78" y="4" width="8" height="3"/>
+    </g>
+    <rect x="29" y="10" width="34" height="2" fill="#58A6FF" opacity=".7"/>
+  </g>
+
+  <g transform="translate(883 279)">
+    <rect x="12" y="0" width="5" height="9" fill="#63748B"/>
+    <rect x="10" y="-3" width="9" height="4" fill="#2DD4BF"/>
+    <rect x="2" y="8" width="27" height="23" rx="3" fill="#26374B" stroke="#73839A" stroke-width="2"/>
+    <rect x="0" y="31" width="31" height="23" fill="#1A283A" stroke="#73839A" stroke-width="2"/>
+    <rect x="6" y="16" width="5" height="5" fill="#58A6FF" class="eye"/>
+    <rect x="20" y="16" width="5" height="5" fill="#58A6FF" class="eye"/>
+    <path d="M10 25H21" stroke="#2DD4BF" stroke-width="2"/>
+    <rect x="-5" y="37" width="7" height="15" fill="#26374B"/>
+    <rect x="31" y="37" width="7" height="15" fill="#26374B"/>
+    <path d="M-2 52H6M28 52H36" stroke="#8B949E" stroke-width="3"/>
+    <rect x="31" y="10" width="10" height="10" fill="#2DD4BF"/>
+    <path d="M32 12H40M32 15H40M32 18H40" stroke="#0D1117" stroke-width="1" opacity=".7"/>
+    <circle cx="11" cy="37" r="2" fill="#A78BFA"/>
+    <circle cx="22" cy="37" r="2" fill="#58A6FF"/>
+  </g>
+  <text x="805" y="369" fill="#687991" font-family="Courier New, monospace" font-size="9" letter-spacing="1">LOCAL BUILD  ·  DATA IN MOTION</text>
+  <rect x="933" y="361" width="7" height="7" fill="#2DD4BF" class="pulse"/>
+</svg>

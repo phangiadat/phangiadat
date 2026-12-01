@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 48" width="100%" height="48" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering focus</title>
+  <desc id="desc">A looping typewriter introduces software engineering at UIT, backend and full-stack development, reliable APIs, and AI agent engineering.</desc>
+  <defs>
+    <clipPath id="line1" clipPathUnits="userSpaceOnUse"><rect x="48" y="0" width="0" height="48" class="type type1"/></clipPath>
+    <clipPath id="line2" clipPathUnits="userSpaceOnUse"><rect x="48" y="0" width="0" height="48" class="type type2"/></clipPath>
+    <clipPath id="line3" clipPathUnits="userSpaceOnUse"><rect x="48" y="0" width="0" height="48" class="type type3"/></clipPath>
+    <clipPath id="line4" clipPathUnits="userSpaceOnUse"><rect x="48" y="0" width="0" height="48" class="type type4"/></clipPath>
+    <style><![CDATA[
+      .type { animation-duration: 20s; animation-timing-function: steps(38, end); animation-iteration-count: infinite; }
+      .type1 { animation-name: line1; }
+      .type2 { animation-name: line2; animation-delay: 5s; }
+      .type3 { animation-name: line3; animation-delay: 10s; }
+      .type4 { animation-name: line4; animation-delay: 15s; }
+      .caret { opacity: 0; animation-duration: 20s; animation-timing-function: steps(38, end); animation-iteration-count: infinite; }
+      .caret1 { animation-name: cursor1; }
+      .caret2 { animation-name: cursor2; animation-delay: 5s; }
+      .caret3 { animation-name: cursor3; animation-delay: 10s; }
+      .caret4 { animation-name: cursor4; animation-delay: 15s; }
+      @keyframes line1 { 0%, 1% { width: 0; } 17% { width: 280px; } 21% { width: 280px; } 22%, 100% { width: 0; } }
+      @keyframes line2 { 0%, 1% { width: 0; } 17% { width: 345px; } 21% { width: 345px; } 22%, 100% { width: 0; } }
+      @keyframes line3 { 0%, 1% { width: 0; } 17% { width: 340px; } 21% { width: 340px; } 22%, 100% { width: 0; } }
+      @keyframes line4 { 0%, 1% { width: 0; } 17% { width: 370px; } 21% { width: 370px; } 22%, 100% { width: 0; } }
+      @keyframes cursor1 { 0%, 2% { transform: translateX(0); opacity: 1; } 17% { transform: translateX(280px); opacity: 1; } 20% { transform: translateX(280px); opacity: 0; } 21% { opacity: 1; } 22%, 100% { transform: translateX(0); opacity: 0; } }
+      @keyframes cursor2 { 0%, 2% { transform: translateX(0); opacity: 1; } 17% { transform: translateX(345px); opacity: 1; } 20% { transform: translateX(345px); opacity: 0; } 21% { opacity: 1; } 22%, 100% { transform: translateX(0); opacity: 0; } }
+      @keyframes cursor3 { 0%, 2% { transform: translateX(0); opacity: 1; } 17% { transform: translateX(340px); opacity: 1; } 20% { transform: translateX(340px); opacity: 0; } 21% { opacity: 1; } 22%, 100% { transform: translateX(0); opacity: 0; } }
+      @keyframes cursor4 { 0%, 2% { transform: translateX(0); opacity: 1; } 17% { transform: translateX(370px); opacity: 1; } 20% { transform: translateX(370px); opacity: 0; } 21% { opacity: 1; } 22%, 100% { transform: translateX(0); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .type { animation: none !important; }
+        .type1 { width: 280px; }
+        .type2, .type3, .type4 { display: none; }
+        .caret { animation: none !important; }
+      }
+    ]]></style>
+  </defs>
+  <rect x="1" y="1" width="558" height="46" rx="9" fill="#0D1117" stroke="#30363D"/>
+  <rect x="15" y="12" width="22" height="22" rx="5" fill="#161B22" stroke="#33435A"/>
+  <text x="21" y="28" fill="#2DD4BF" font-family="Courier New, monospace" font-size="14" font-weight="700">&gt;</text>
+  <g clip-path="url(#line1)"><text x="49" y="29" fill="#58A6FF" font-family="Courier New, monospace" font-size="17">Software Engineering @ UIT</text></g>
+  <g clip-path="url(#line2)"><text x="49" y="29" fill="#58A6FF" font-family="Courier New, monospace" font-size="17">Backend &amp; Full-Stack Development</text></g>
+  <g clip-path="url(#line3)"><text x="49" y="29" fill="#58A6FF" font-family="Courier New, monospace" font-size="17">Reliable APIs · Thoughtful Systems</text></g>
+  <g clip-path="url(#line4)"><text x="49" y="29" fill="#58A6FF" font-family="Courier New, monospace" font-size="17">Exploring RAG &amp; AI Agent Engineering</text></g>
+  <rect class="caret caret1" x="49" y="14" width="2" height="18" fill="#2DD4BF"/>
+  <rect class="caret caret2" x="49" y="14" width="2" height="18" fill="#2DD4BF"/>
+  <rect class="caret caret3" x="49" y="14" width="2" height="18" fill="#2DD4BF"/>
+  <rect class="caret caret4" x="49" y="14" width="2" height="18" fill="#2DD4BF"/>
+</svg>

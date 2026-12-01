@@ -1,0 +1,37 @@
+name: Generate 3D contribution graph
+
+on:
+  schedule:
+    - cron: "43 2 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: profile-3d-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Generate the custom contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: phangiadat
+          SETTING_JSON: conf/github-profile-3d-contrib.json
+
+      - name: Verify generated SVG
+        run: test -s profile-3d-contrib/midnight.svg
+
+      - name: Publish to the 3D graph output branch
+        run: bash .github/scripts/publish-profile-assets.sh output-3d-contrib profile-3d-contrib midnight.svg

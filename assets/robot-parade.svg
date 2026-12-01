@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 142" width="100%" height="auto" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
+  <title id="title">Build, learn, iterate</title>
+  <desc id="desc">A tiny pixel robot carries a glowing data cube from a server rack to a database while small packets move along a quiet network line.</desc>
+  <defs>
+    <linearGradient id="floor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#161B22"/>
+      <stop offset=".55" stop-color="#111A27"/>
+      <stop offset="1" stop-color="#161B22"/>
+    </linearGradient>
+    <style><![CDATA[
+      .walker { animation: traverse 18s linear infinite; }
+      .leg-a { animation: step-a .4s steps(2, end) infinite; transform-origin: 0 0; }
+      .leg-b { animation: step-b .4s steps(2, end) infinite; transform-origin: 0 0; }
+      .packet { animation: packet 4.4s linear infinite; }
+      .packet-delay { animation-delay: 2.2s; }
+      .server-light { animation: pulse 1.9s ease-in-out infinite; }
+      .bubble-a { animation: bubble-a 8s steps(1, end) infinite; }
+      .bubble-b { animation: bubble-b 8s steps(1, end) infinite; }
+      @keyframes traverse {
+        0% { transform: translateX(0); opacity: 0; }
+        5% { opacity: 1; }
+        88% { opacity: 1; }
+        96%, 100% { transform: translateX(645px); opacity: 0; }
+      }
+      @keyframes step-a { 0%, 49% { transform: translateY(0); } 50%, 100% { transform: translateY(-3px); } }
+      @keyframes step-b { 0%, 49% { transform: translateY(-3px); } 50%, 100% { transform: translateY(0); } }
+      @keyframes packet { 0% { transform: translateX(0); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateX(610px); opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: .4; } 50% { opacity: 1; } }
+      @keyframes bubble-a { 0%, 8%, 45%, 100% { opacity: 0; } 12%, 38% { opacity: 1; } }
+      @keyframes bubble-b { 0%, 48%, 88%, 100% { opacity: 0; } 54%, 82% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .walker, .leg-a, .leg-b, .packet, .server-light, .bubble-a, .bubble-b { animation: none !important; }
+      }
+    ]]></style>
+  </defs>
+  <rect x="1" y="1" width="958" height="140" rx="10" fill="url(#floor)" stroke="#30363D" stroke-width="2"/>
+  <path d="M26 108H934" stroke="#34445D" stroke-width="2"/>
+  <path d="M34 112H128M834 112H925" stroke="#58A6FF" stroke-opacity=".24" stroke-width="2" stroke-dasharray="5 7"/>
+  <text x="383" y="28" fill="#8B949E" font-family="Courier New, monospace" font-size="10" letter-spacing="1.5">PACKET ROUTE  /  BUILD → LEARN → ITERATE</text>
+
+  <g transform="translate(42 45)">
+    <rect x="0" y="0" width="74" height="57" rx="4" fill="#101722" stroke="#52647D" stroke-width="2"/>
+    <rect x="7" y="7" width="60" height="18" fill="#1C2A3D"/>
+    <rect x="7" y="31" width="60" height="18" fill="#1C2A3D"/>
+    <rect x="14" y="13" width="24" height="5" fill="#263B55"/>
+    <rect x="14" y="37" width="24" height="5" fill="#263B55"/>
+    <circle class="server-light" cx="56" cy="15" r="3" fill="#2DD4BF"/>
+    <circle class="server-light" cx="56" cy="39" r="3" fill="#58A6FF"/>
+    <rect x="19" y="58" width="37" height="3" fill="#52647D"/>
+  </g>
+
+  <path d="M120 83H836" fill="none" stroke="#2B3B52" stroke-width="2" stroke-dasharray="4 6"/>
+  <circle class="packet" cx="126" cy="83" r="3" fill="#58A6FF"/>
+  <circle class="packet packet-delay" cx="126" cy="83" r="2.5" fill="#2DD4BF"/>
+
+  <g class="walker" transform="translate(142 54)">
+    <g transform="translate(0 0)">
+      <rect x="8" y="3" width="30" height="26" rx="3" fill="#26374B" stroke="#8B9BB0" stroke-width="2"/>
+      <rect x="13" y="11" width="6" height="6" fill="#58A6FF"/>
+      <rect x="28" y="11" width="6" height="6" fill="#58A6FF"/>
+      <path d="M17 22H29" stroke="#2DD4BF" stroke-width="2"/>
+      <rect x="18" y="-7" width="9" height="9" fill="#26374B" stroke="#8B9BB0"/>
+      <rect x="21" y="-13" width="4" height="6" fill="#2DD4BF"/>
+      <rect x="12" y="31" width="23" height="21" fill="#1A283A" stroke="#8B9BB0" stroke-width="2"/>
+      <rect x="5" y="35" width="7" height="16" fill="#26374B"/>
+      <rect x="35" y="35" width="7" height="16" fill="#26374B"/>
+      <rect x="40" y="35" width="10" height="5" fill="#53647B"/>
+      <rect x="47" y="28" width="13" height="13" fill="#2DD4BF"/>
+      <path d="M50 31H57M50 34H57M50 37H57" stroke="#0D1117" stroke-width="1" opacity=".65"/>
+      <g class="leg-a"><path d="M17 52V62H9" fill="none" stroke="#8B9BB0" stroke-width="4"/></g>
+      <g class="leg-b"><path d="M30 52V62H38" fill="none" stroke="#8B9BB0" stroke-width="4"/></g>
+      <path d="M5 63H13M34 63H42" stroke="#A9B6C7" stroke-width="3"/>
+    </g>
+  </g>
+
+  <g class="bubble-a">
+    <path d="M388 47H566V76H415L405 84V76H388Z" fill="#0D1117" stroke="#40516A" stroke-width="2"/>
+    <text x="404" y="66" fill="#58A6FF" font-family="Courier New, monospace" font-size="12">Build. Learn. Iterate.</text>
+  </g>
+  <g class="bubble-b">
+    <path d="M388 47H566V76H415L405 84V76H388Z" fill="#0D1117" stroke="#40516A" stroke-width="2"/>
+    <text x="404" y="66" fill="#2DD4BF" font-family="Courier New, monospace" font-size="12">All systems operational.</text>
+  </g>
+
+  <g transform="translate(847 43)">
+    <ellipse cx="38" cy="9" rx="34" ry="9" fill="#1B2A3E" stroke="#74859C" stroke-width="2"/>
+    <path d="M4 9V55C4 61 19 66 38 66S72 61 72 55V9" fill="#182536" stroke="#74859C" stroke-width="2"/>
+    <ellipse cx="38" cy="55" rx="34" ry="10" fill="#1B2A3E" stroke="#74859C" stroke-width="2"/>
+    <path d="M5 24C5 30 20 35 38 35S71 30 71 24M5 40C5 46 20 51 38 51S71 46 71 40" fill="none" stroke="#52647D" stroke-width="2"/>
+    <circle cx="60" cy="18" r="3" fill="#A78BFA"/>
+    <circle cx="60" cy="34" r="3" fill="#58A6FF"/>
+    <circle class="server-light" cx="60" cy="49" r="3" fill="#2DD4BF"/>
+  </g>
+  <text x="848" y="126" fill="#687991" font-family="Courier New, monospace" font-size="9" letter-spacing="1">DATABASE / READY</text>
+</svg>

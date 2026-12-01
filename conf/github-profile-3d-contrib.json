@@ -1,0 +1,19 @@
+[
+  {
+    "type": "normal",
+    "fileName": "midnight.svg",
+    "backgroundColor": "#0D1117",
+    "foregroundColor": "#E6EDF3",
+    "strongColor": "#58A6FF",
+    "weakColor": "#8B949E",
+    "radarColor": "#2DD4BF",
+    "growingAnimation": true,
+    "contribColors": [
+      "#161B22",
+      "#1D2A3A",
+      "#315D8D",
+      "#58A6FF",
+      "#A78BFA"
+    ]
+  }
+]
