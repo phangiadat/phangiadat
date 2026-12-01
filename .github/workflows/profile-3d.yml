@@ -30,6 +30,9 @@ jobs:
           USERNAME: phangiadat
           SETTING_JSON: conf/github-profile-3d-contrib.json
 
+      - name: Keep only the contribution calendar
+        run: python3 .github/scripts/trim-profile-3d.py profile-3d-contrib/midnight.svg
+
       - name: Verify generated SVG
         run: test -s profile-3d-contrib/midnight.svg
 
